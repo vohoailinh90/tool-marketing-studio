@@ -1,0 +1,80 @@
+id: 01-dsh-go
+status: draft
+format: portrait
+series: Radar GitHub · 2026-12-02
+link: 01-dsh-go
+slides:
+- layout: cover
+  emoji: 🤖
+  eyebrow: Radar GitHub · AI
+  title: 'Dsh-Go: Chạy DeepSeek Harness trên điện thoại'
+  subtitle: Ứng dụng Android chạy DeepSeek Harness bản di động, tích hợp môi trường Linux cục bộ và khả
+    năng điều khiển máy tính từ xa.
+- layout: stat
+  eyebrow: Số liệu theo ngày quét
+  value: '36.928'
+  label: sao trên GitHub
+  caption: AGPL-3.0 · Dart
+- layout: quote
+  text: Người dùng muốn sử dụng DeepSeek Harness ngay trên thiết bị di động mà không phải phụ thuộc hoàn
+    toàn vào máy tính bàn.
+  author: Vấn đề nó giải quyết
+- layout: flow
+  variant: after
+  title: Nó chạy thế nào
+  steps:
+  - text: 'Khởi động: Khởi động ứng dụng trên Android và chọn chạy môi trường Linux cục bộ hoặc kết nối
+      máy tính từ xa.'
+  - text: 'Xử lý yêu cầu: Giao diện nhận lệnh từ người dùng và chuyển tiếp tới engine DeepSeek Harness
+      chạy trong ứng dụng hoặc máy chủ.'
+  - text: 'Thực thi: Engine thực thi các tác vụ, hiển thị kết quả qua giao diện chat bản địa hoặc qua
+      trang web tích hợp.'
+- layout: features
+  title: Các mảnh ghép
+  items:
+  - emoji: 🧩
+    title: DSH Engine
+    text: Chạy môi trường Linux và xử lý tác vụ cốt lõi trên điện thoại.
+  - emoji: ⚙️
+    title: Flutter Interface
+    text: Cung cấp giao diện người dùng trên Android và các nền tảng khác.
+  - emoji: 🔌
+    title: DSH Remote
+    text: Hỗ trợ kết nối và điều khiển máy tính hoặc máy chủ từ xa.
+- layout: checklist
+  title: Học được gì
+  tone: ok
+  items:
+  - Cách xây dựng ứng dụng di động tích hợp môi trường Linux không cần Root
+  - Kỹ thuật biên dịch ứng dụng Flutter kết hợp runtime tùy chỉnh cho Android
+  - Phương pháp kết nối điều khiển máy tính từ xa từ thiết bị di động
+- layout: pains
+  title: Lưu ý
+  tone: accent
+  items:
+  - emoji: ⚠️
+    text: Ứng dụng yêu cầu thiết bị Android 8.0 trở lên và khoảng 1 GB không gian trống cho môi trường
+      cục bộ
+  - emoji: ⚠️
+    text: DSH Go là dự án mã nguồn mở cộng đồng, không phải sản phẩm chính thức từ DeepSeek
+  - emoji: ⚠️
+    text: Việc sử dụng các công cụ tự động hoặc điều khiển hệ thống có thể tiềm ẩn rủi ro về dữ liệu và
+      bảo mật nếu không cẩn thận
+- layout: cta
+  emoji: 📌
+  title: Lưu lại để học dần
+  text: Mỗi tuần hai lần có một repo mới.
+  show_link: false
+platforms:
+  facebook:
+    caption: 'Biến điện thoại Android thành trung tâm điều khiển DeepSeek Harness với DSH Go!
+
+
+      Nội dung do AI tóm tắt từ README và cấu trúc repo; hãy đọc repo gốc trước khi dùng.'
+    first_comment: 'Repo gốc: {link}'
+    hashtags:
+    - DeepSeek
+    - Android
+    - Flutter
+    - AI
+    - OpenSource

@@ -1,0 +1,92 @@
+id: 01-founder-skill
+status: draft
+format: portrait
+series: Radar GitHub · 2026-12-05
+link: 01-founder-skill
+slides:
+- layout: cover
+  emoji: 🚀
+  eyebrow: Radar GitHub · Khởi nghiệp
+  title: 'founder-skill: Các kỹ năng Claude thử nghiệm ý tưởng kinh doanh'
+  subtitle: Bộ kỹ năng Claude mã nguồn mở giúp đánh giá ý tưởng kinh doanh, khảo sát 100 người mua mô
+    phỏng, tính tài chính CFO và lập kế hoạch trước khi ra mắt.
+- layout: stat
+  eyebrow: Số liệu theo ngày quét
+  value: '5.973'
+  label: sao trên GitHub
+  caption: MIT · Python
+- layout: quote
+  text: Nhiều người khởi nghiệp tốn hàng nghìn USD ra mắt sản phẩm nhưng thất bại do định giá sai hoặc
+    không lường trước điểm hòa vốn.
+  author: Vấn đề nó giải quyết
+- layout: flow
+  variant: after
+  title: Nó chạy thế nào
+  steps:
+  - text: 'Hội đồng phản biện: Ba thành viên hội đồng ảo áp dụng các khung lý thuyết chấm điểm ý tưởng
+      và bỏ phiếu thông qua kèm danh sách điều kiện rủi ro cần xử lý.'
+  - text: 'Quét đối thủ và người mua: Thu thập dữ liệu đối thủ từ nguồn công khai, sau đó tạo 100 tác
+      tử người mua đại diện cho khách mục tiêu để tìm lý do từ chối mua.'
+  - text: 'Định giá và tài chính: Xác định khoảng giá chấp nhận được bằng phương pháp Van Westendorp,
+      thiết kế gói ưu đãi và tính toán biên lợi nhuận, điểm hòa vốn.'
+  - text: 'Tổng hợp bản kế hoạch: Tập hợp toàn bộ kết quả phân tích thành bản kế hoạch kinh doanh với
+      kết luận tính toán tự động: Profitable, Not yet hoặc Incomplete.'
+- layout: features
+  title: Các mảnh ghép
+  items:
+  - emoji: 🧩
+    title: founder-board
+    text: Hội đồng ba thành viên chấm điểm ý tưởng và đưa ra danh sách rủi ro cần xử lý
+  - emoji: ⚙️
+    title: founder-consumer
+    text: Mô phỏng 100 tác tử người mua đại diện khách hàng để thu thập phản đối và tỷ lệ mua
+  - emoji: 🔌
+    title: founder-cfo
+    text: Tính toán kinh tế học đơn vị, biên lợi nhuận thực tế và điểm hòa vốn
+  - emoji: 📦
+    title: founder-plan
+    text: Tổng hợp mọi dữ liệu thành bản kế hoạch kinh doanh và đưa ra phán quyết tự động
+- layout: checklist
+  title: Học được gì
+  tone: ok
+  items:
+  - Cách phân rã quy trình thẩm định kinh doanh thành từng kỹ năng chuyên biệt.
+  - Mô hình hóa khách hàng bằng swarm sub-agent để tìm ra các lý do từ chối mua hàng.
+  - Tách biệt phần tính toán số liệu bằng Python chuẩn khỏi phần lý luận của mô hình ngôn ngữ.
+- layout: pains
+  title: Lưu ý
+  tone: accent
+  items:
+  - emoji: ⚠️
+    text: Khách hàng mô phỏng từ AI có xu hướng dễ tính, tỷ lệ mua chỉ là cận trên và cần kiểm chứng thực
+      tế.
+  - emoji: ⚠️
+    text: Dự án không cung cấp lời khuyên tài chính, pháp lý hay thuế.
+  - emoji: ⚠️
+    text: Kết quả tính toán phụ thuộc hoàn toàn vào độ chính xác của số liệu đầu vào do bạn cung cấp.
+- layout: cta
+  emoji: 📌
+  title: Lưu lại để học dần
+  text: Mỗi tuần hai lần có một repo mới.
+  show_link: false
+platforms:
+  facebook:
+    caption: 'Bộ kỹ năng Claude giúp bạn thử nghiệm ý tưởng kinh doanh trước khi mở quán hay tung sản
+      phẩm.
+
+
+      Có hội đồng phản biện, CFO tính điểm hòa vốn và 100 khách hàng AI phản đối.
+
+      Hoàn toàn miễn phí, mã nguồn mở MIT, không cần API key.
+
+      Chạy bằng Python 3.8 thư viện chuẩn cực nhẹ.
+
+
+      Nội dung do AI tóm tắt từ README và cấu trúc repo; hãy đọc repo gốc trước khi dùng.'
+    first_comment: 'Repo gốc: {link}'
+    hashtags:
+    - Startup
+    - ClaudeAI
+    - KinhDoanh
+    - AI
+    - OpenSource

@@ -1,0 +1,82 @@
+id: 01-founder-skill
+status: draft
+format: portrait
+series: Radar GitHub · 2026-12-09
+link: 01-founder-skill
+slides:
+- layout: cover
+  emoji: 🚀
+  eyebrow: Radar GitHub · Khởi nghiệp
+  title: Kiểm thử ý tưởng kinh doanh với các kỹ năng Claude miễn phí
+  subtitle: Các kỹ năng Claude miễn phí giúp bạn kiểm thử ý tưởng kinh doanh, phân tích tài chính và mô
+    phỏng khách hàng tiềm năng mà không cần tài khoản hay API key.
+- layout: stat
+  eyebrow: Số liệu theo ngày quét
+  value: '6.300'
+  label: sao trên GitHub
+  caption: MIT · Python
+- layout: quote
+  text: Nhiều người khởi nghiệp tốn kém thời gian và tiền bạc để rồi phát hiện ra sản phẩm không có người
+    mua. Thiếu một quy trình kiểm định ý tưởng và mô phỏng phản ứng thị trường trước khi bắt tay làm khiến
+    rủi ro thất bại tăng cao.
+  author: Vấn đề nó giải quyết
+- layout: flow
+  variant: after
+  title: Nó chạy thế nào
+  steps:
+  - text: 'Hội đồng quản trị AI: Đánh giá ý tưởng dựa trên các khung lý thuyết kinh doanh đã được xuất
+      bản.'
+  - text: 'Mô phỏng người tiêu dùng: Tạo nhóm tác nhân người mua dựa trên khách hàng mục tiêu để kiểm
+      tra các phản hồi và sự phản đối.'
+  - text: 'Phân tích tài chính: Tính toán đơn vị kinh tế, biên lợi nhuận, điểm hòa vốn và dòng tiền cần
+      thiết.'
+- layout: features
+  title: Các mảnh ghép
+  items:
+  - emoji: 🧩
+    title: Founder Board
+    text: Đóng vai hội đồng quản trị chấm điểm và tìm rủi ro chết người.
+  - emoji: ⚙️
+    title: Consumer Panel
+    text: Mô phỏng người mua để kiểm tra tỷ lệ mua hàng.
+  - emoji: 🔌
+    title: CFO Tool
+    text: Tính toán kinh tế đơn vị và các kịch bản tài chính.
+  - emoji: 📦
+    title: Pricing Strategist
+    text: Xác định dải giá tối ưu bằng phương pháp Van Westendorp.
+- layout: checklist
+  title: Học được gì
+  tone: ok
+  items:
+  - Cách cấu trúc các kỹ năng cho trợ lý AI để phân tích kinh doanh
+  - Phương pháp mô phỏng người tiêu dùng bằng các tác nhân AI độc lập
+  - Cách áp dụng các mô hình tài chính đơn vị vào kiểm định startup
+- layout: pains
+  title: Lưu ý
+  tone: accent
+  items:
+  - emoji: ⚠️
+    text: Hội đồng quản trị áp dụng các khung lý thuyết tóm tắt, không phải là chuyên gia thực tế.
+  - emoji: ⚠️
+    text: Bảng khảo sát người tiêu dùng là mô phỏng, ngôn ngữ của mô hình có xu hướng dễ dãi nên cần xác
+      thực thực tế.
+  - emoji: ⚠️
+    text: Các con số tài chính phụ thuộc hoàn toàn vào độ chính xác của đầu vào bạn cung cấp.
+- layout: cta
+  emoji: 📌
+  title: Lưu lại để học dần
+  text: Mỗi tuần hai lần có một repo mới.
+  show_link: false
+platforms:
+  facebook:
+    caption: 'Kiểm thử ý tưởng kinh doanh của bạn với các kỹ năng Claude miễn phí trước khi tốn tiền thật!
+
+
+      Nội dung do AI tóm tắt từ README và cấu trúc repo; hãy đọc repo gốc trước khi dùng.'
+    first_comment: 'Repo gốc: {link}'
+    hashtags:
+    - startup
+    - claude
+    - kinhdoanh
+    - ai

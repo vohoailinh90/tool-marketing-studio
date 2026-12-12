@@ -1,0 +1,15 @@
+tool: github-radar
+langs:
+- vi
+platforms:
+- facebook
+goal: 'Share what 3 popular free GitHub projects teach, scanned on 2026-12-12: one clear explanation per
+  project, so readers learn the idea and save the post.'
+links:
+  01-mdldm-maitian: https://github.com/CzzzzzzJ/mdldm-maitian
+  02-jeecgboot: https://github.com/jeecgboot/JeecgBoot
+  03-paperclip: https://github.com/paperclipai/paperclip
+utm:
+  medium: social
+  campaign: radar-2026-12-12
+schedule: []

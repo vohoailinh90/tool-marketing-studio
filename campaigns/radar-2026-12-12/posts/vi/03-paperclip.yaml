@@ -1,0 +1,99 @@
+id: 03-paperclip
+status: draft
+format: portrait
+series: Radar GitHub · 2026-12-12
+link: 03-paperclip
+slides:
+- layout: cover
+  emoji: 🤖
+  eyebrow: Radar GitHub · AI
+  title: Quản lý và điều phối AI Agent tại nơi làm việc với Paperclip
+  subtitle: Paperclip là ứng dụng nguồn mở giúp tổ chức, phân quyền, giao việc và kiểm soát chi phí cho
+    nhiều AI agent làm việc cùng nhau.
+- layout: stat
+  eyebrow: Số liệu theo ngày quét
+  value: '121.172'
+  label: sao trên GitHub
+  caption: MIT · TypeScript
+- layout: quote
+  text: Khi sử dụng nhiều AI agent như Claude Code hay OpenClaw, các nhóm dễ gặp tình trạng agent tranh
+    giành tác vụ, mất dấu phiên làm việc và khó kiểm soát chi phí API.
+  author: Vấn đề nó giải quyết
+- layout: flow
+  variant: after
+  title: Nó chạy thế nào
+  steps:
+  - text: 'Xây dựng sơ đồ công ty: Thiết lập các vai trò, cấp bậc báo cáo, mục tiêu và phạm vi ranh giới
+      cho từng tổ chức trong cùng một triển khai.'
+  - text: 'Giao việc và phân luồng tác vụ: Tác vụ được gán cho agent hoặc con người với cơ chế khóa nguyên
+      tử (atomic checkout), bảo đảm không có hai tác nhân cùng xử lý.'
+  - text: 'Kích hoạt bằng nhịp tim (Heartbeats): Agent được đánh thức khi có việc phân công mới, tin nhắn
+      phản hồi, hoặc định kỳ theo lịch trình tự động.'
+  - text: 'Kiểm soát ngân sách và phê duyệt: Theo dõi chi phí báo cáo, cảnh báo vượt ngưỡng, tự động dừng
+      công việc và bắt buộc phê duyệt qua các cổng kiểm duyệt.'
+- layout: features
+  title: Các mảnh ghép
+  items:
+  - emoji: 🧩
+    title: Paperclip Server & CLI
+    text: Máy chủ điều phối tiến trình, quản lý khóa tác vụ và phục vụ API giao tiếp.
+  - emoji: ⚙️
+    title: Embedded PostgreSQL
+    text: Cơ sở dữ liệu nhúng lưu trữ tác vụ, bình luận, phân quyền và dữ liệu tổ chức.
+  - emoji: 🔌
+    title: Agent Adapters & Connectors
+    text: Cổng kết nối các mô hình agent (Claude Code, Codex, OpenClaw) và máy chủ MCP.
+  - emoji: 📦
+    title: Skill Studio
+    text: Nơi quản lý, viết và nạp kỹ năng chia sẻ cho agent ngay trong thời gian chạy.
+  - emoji: 🧠
+    title: Web Dashboard
+    text: Giao diện web và thiết bị di động để giám sát, phân công và kiểm duyệt tác vụ.
+- layout: checklist
+  title: Học được gì
+  tone: ok
+  items:
+  - Khóa tác vụ nguyên tử (atomic task checkout) giúp loại bỏ xung đột khi nhiều agent cùng hoạt động.
+  - Tách biệt quyền truy cập của con người và quyền thực thi của agent qua cổng gateway có thể thu hồi.
+  - Kỹ thuật tiêm kỹ năng thời gian chạy (runtime skill injection) giúp agent học quy trình mà không cần
+    tái huấn luyện.
+  - Lưu trữ ngữ cảnh bền vững (persistent context) giúp adapter khôi phục phiên làm việc qua nhiều lần
+    chạy.
+- layout: pains
+  title: Lưu ý
+  tone: accent
+  items:
+  - emoji: ⚠️
+    text: Yêu cầu phiên bản Node.js tối thiểu là 24.11 trở lên.
+  - emoji: ⚠️
+    text: Đăng nhập gói thuê bao Claude và Codex trên máy cục bộ cần cài đặt thêm Python 3 và CLI tương
+      ứng.
+  - emoji: ⚠️
+    text: Phát triển từ mã nguồn cần có Rust toolchain nếu muốn tự biên dịch Paperclip Runner.
+- layout: cta
+  emoji: 📌
+  title: Lưu lại để học dần
+  text: Mỗi tuần hai lần có một repo mới.
+  show_link: false
+platforms:
+  facebook:
+    caption: 'Tổ chức và quản lý cả đội ngũ AI agent tại nơi làm việc với Paperclip 📎
+
+
+      Bạn dùng nhiều AI agent nhưng không có cách nào kiểm soát ngân sách và tiến độ?
+
+      Paperclip cung cấp sơ đồ công ty, luồng phê duyệt và cơ chế giao việc nguyên tử.
+
+      Hoàn toàn tự lưu trữ cục bộ với PostgreSQL tích hợp sẵn, không cần tạo tài khoản.
+
+      Chỉ cần 1 lệnh npx để khởi chạy ngay trên máy tính của bạn.
+
+
+      Nội dung do AI tóm tắt từ README và cấu trúc repo; hãy đọc repo gốc trước khi dùng.'
+    first_comment: 'Repo gốc: {link}'
+    hashtags:
+    - Paperclip
+    - AIAgents
+    - OpenSource
+    - DevTools
+    - AgentOrchestration

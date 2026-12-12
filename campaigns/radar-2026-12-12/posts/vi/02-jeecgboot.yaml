@@ -1,0 +1,92 @@
+id: 02-jeecgboot
+status: draft
+format: portrait
+series: Radar GitHub · 2026-12-12
+link: 02-jeecgboot
+slides:
+- layout: cover
+  emoji: 🧩
+  eyebrow: Radar GitHub · Giải pháp
+  title: 'JeecgBoot: Nền tảng AI Low-Code nguồn mở cho doanh nghiệp'
+  subtitle: Nền tảng AI Low-Code nguồn mở cung cấp sẵn phân quyền, đa người thuê, quy trình duyệt BPM,
+    báo cáo và trạm AI cho ứng dụng doanh nghiệp.
+- layout: stat
+  eyebrow: Số liệu theo ngày quét
+  value: '48.780'
+  label: sao trên GitHub
+  caption: Apache-2.0 · Java
+- layout: quote
+  text: Xây dựng hệ thống quản trị như OA, ERP, CRM thường tốn 80% công sức vào các tính năng lặp lại
+    như phân quyền, phê duyệt và báo cáo.
+  author: Vấn đề nó giải quyết
+- layout: flow
+  variant: after
+  title: Nó chạy thế nào
+  steps:
+  - text: 'Cung cấp hạ tầng doanh nghiệp sẵn có: Nền tảng tích hợp sẵn mô hình RBAC, phân quyền nút bấm/dữ
+      liệu/trường, đa người thuê, phê duyệt quy trình và báo cáo in ấn.'
+  - text: 'Sinh mã và điều khiển bằng metadata: Công cụ Online Form cho phép cấu hình CRUD không cần viết
+      mã hoặc sinh mã nguồn chuẩn Java và Vue3 để phát triển tiếp.'
+  - text: 'Kết hợp AI Skills qua ngôn ngữ tự nhiên: Nhận lệnh từ các trợ lý AI để tự động tạo bảng cơ
+      sở dữ liệu, dựng quy trình Flowable BPMN và thiết kế màn hình báo cáo.'
+  - text: 'Tích hợp trạm ứng dụng AI toàn diện: Cung cấp không gian quản lý mô hình (ChatGPT, DeepSeek,
+      Ollama), điều phối AI Flow, kết nối cơ sở tri thức RAG và plugin MCP.'
+- layout: features
+  title: Các mảnh ghép
+  items:
+  - emoji: 🧩
+    title: jeecg-boot
+    text: Backend Spring Boot 4 xử lý nghiệp vụ, bảo mật, dữ liệu MyBatis-Plus và hỗ trợ vi dịch vụ
+  - emoji: ⚙️
+    title: jeecgboot-vue3
+    text: Frontend xây dựng trên Vue3, TypeScript, Vite và Ant Design Vue hỗ trợ kiểm soát quyền chi tiết
+  - emoji: 🔌
+    title: Online Low-Code & Codegen
+    text: Bộ công cụ thiết kế biểu mẫu online, sinh mã nguồn CRUD và dựng báo cáo trực quan
+  - emoji: 📦
+    title: AI Application Platform
+    text: Mô-đun quản lý AI, điều phối quy trình prompt, trợ lý chat và cơ sở tri thức RAG
+- layout: checklist
+  title: Học được gì
+  tone: ok
+  items:
+  - Cách giảm thiểu chi phí token của AI bằng cách dựng sẵn khung nền tảng cho các tính năng dùng chung.
+  - Mô hình phối hợp giữa cấu hình Zero-Code trên giao diện và tự động sinh mã nguồn khi cần mở rộng.
+  - Cách tổ chức phân quyền hạt mịn đến từng nút bấm, trường biểu mẫu và hàng dữ liệu trong hệ thống lớn.
+- layout: pains
+  title: Lưu ý
+  tone: accent
+  items:
+  - emoji: ⚠️
+    text: Không phù hợp cho các sản phẩm C-End đơn thuần, landing page marketing hoặc công cụ trang đơn
+      cực nhẹ.
+  - emoji: ⚠️
+    text: Yêu cầu cài đặt môi trường ban đầu gồm Docker, Maven, pnpm phiên bản 10+ và Node 20+.
+  - emoji: ⚠️
+    text: Được xây dựng chuyên biệt trên ngăn xếp Java và Vue3, không tối ưu cho các đội ngũ phát triển
+      ngôn ngữ khác.
+- layout: cta
+  emoji: 📌
+  title: Lưu lại để học dần
+  text: Mỗi tuần hai lần có một repo mới.
+  show_link: false
+platforms:
+  facebook:
+    caption: 'JeecgBoot - Nền tảng Low-Code AI mã nguồn mở cho các hệ thống quản trị doanh nghiệp phức
+      tạp!
+
+      Tích hợp sẵn phân quyền RBAC, đa người thuê và quy trình BPM.
+
+      AI hỗ trợ sinh mã nguồn tự động qua ngôn ngữ tự nhiên.
+
+      Sẵn sàng triển khai nhanh chóng với Docker Compose.
+
+
+      Nội dung do AI tóm tắt từ README và cấu trúc repo; hãy đọc repo gốc trước khi dùng.'
+    first_comment: 'Repo gốc: {link}'
+    hashtags:
+    - JeecgBoot
+    - LowCode
+    - Java
+    - Vue3
+    - OpenSource

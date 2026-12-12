@@ -1,0 +1,95 @@
+id: 01-mdldm-maitian
+status: draft
+format: portrait
+series: Radar GitHub · 2026-12-12
+link: 01-mdldm-maitian
+slides:
+- layout: cover
+  emoji: 🧩
+  eyebrow: Radar GitHub · Giải pháp
+  title: 'Maitian: Tự động hóa đăng bài đa nền tảng và đo lường số liệu'
+  subtitle: Maitian là bàn làm việc điều phối phát hành nội dung đa nền tảng điều khiển bởi Agent, tự
+    động kiểm tra số liệu và báo cáo qua Feishu.
+- layout: stat
+  eyebrow: Số liệu theo ngày quét
+  value: '2.946'
+  label: sao trên GitHub
+  caption: MIT · C
+- layout: quote
+  text: Người sáng tạo nội dung một mình phải đăng tải trên 6-7 nền tảng với văn bản và ảnh bìa khác nhau.
+    Sau khi đăng, việc theo dõi lượt xem, tương tác, tăng trưởng follower và doanh thu chuyển đổi rất
+    tốn công sức.
+  author: Vấn đề nó giải quyết
+- layout: flow
+  variant: after
+  title: Nó chạy thế nào
+  steps:
+  - text: 'Soạn thảo tài nguyên: AI Agent phân tích video thành phẩm, viết tiêu đề, mô tả và tạo file
+      publish.json theo từng nền tảng.'
+  - text: 'Lên lịch và phân phối: Maitian nạp dự án vào kế hoạch phân phát, điều khiển Chrome tự động
+      điền form upload trên từng trang.'
+  - text: 'Kiểm soát an toàn: Nền tảng quốc tế tự bấm đăng, 4 nền tảng nội địa chỉ điền sẵn và dừng lại
+      chờ bạn tự tay bấm nút xuất bản.'
+  - text: 'Thu thập số liệu tự động: Mỗi ngày hệ thống tự thu thập lượt xem, tương tác, lượng follower
+      mới và đẩy báo cáo thẻ màu qua Feishu.'
+- layout: features
+  title: Các mảnh ghép
+  items:
+  - emoji: 🧩
+    title: Maitian Core (Hub)
+    text: Lập kế hoạch, quản lý tiến trình phân phối, chống trùng lặp và thu thập số liệu định kỳ.
+  - emoji: ⚙️
+    title: Maitian Chrome Extension
+    text: Mở trang đăng video, tải file media, điền nội dung và thiết lập lịch đăng trên trình duyệt.
+  - emoji: 🔌
+    title: Data Dashboard
+    text: Hiển thị lịch phát hành, phễu chuyển đổi doanh thu và biểu đồ phân tích lượt xem.
+  - emoji: 📦
+    title: Feishu Notifier
+    text: Gửi thông báo thẻ màu về tiến độ đăng bài, trạng thái tài khoản và báo cáo định kỳ.
+- layout: checklist
+  title: Học được gì
+  tone: ok
+  items:
+  - 'Thiết kế Human-in-the-loop: tự động hoá khâu điền form nhưng để con người bấm xuất bản trên các kênh
+    kiểm duyệt chặt'
+  - Cơ chế lưu trữ phiên làm việc an toàn thông qua profile Chrome chuyên dụng thay vì lưu mật khẩu tài
+    khoản
+  - Tách biệt module thu thập số liệu định kỳ và hiển thị widget qua API đọc số liệu tổng hợp
+- layout: pains
+  title: Lưu ý
+  tone: accent
+  items:
+  - emoji: ⚠️
+    text: Chỉ hỗ trợ một tài khoản cho mỗi nền tảng trên một Chrome profile duy nhất
+  - emoji: ⚠️
+    text: Yêu cầu giữ máy tính bật thường xuyên để chạy daemon và tác vụ định kỳ
+  - emoji: ⚠️
+    text: Bắt buộc Node.js ≥ 22.5 do phụ thuộc vào module node:sqlite tích hợp sẵn
+- layout: cta
+  emoji: 📌
+  title: Lưu lại để học dần
+  text: Mỗi tuần hai lần có một repo mới.
+  show_link: false
+platforms:
+  facebook:
+    caption: 'Maitian: Bộ điều phối đăng bài tự động 7 nền tảng và dashboard theo dõi số liệu cho creator.
+
+
+      - Tự điền nội dung, bạn bấm đăng
+
+      - Tự cào tương tác, follower mỗi ngày
+
+      - Báo cáo thẻ màu Feishu và widget điện thoại
+
+      - Chạy trên máy riêng, không lưu mật khẩu
+
+
+      Nội dung do AI tóm tắt từ README và cấu trúc repo; hãy đọc repo gốc trước khi dùng.'
+    first_comment: 'Repo gốc: {link}'
+    hashtags:
+    - Maitian
+    - OpenSource
+    - Automation
+    - ContentCreator
+    - NodeJS

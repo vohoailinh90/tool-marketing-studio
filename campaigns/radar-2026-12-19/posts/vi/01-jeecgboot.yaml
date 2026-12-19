@@ -1,0 +1,77 @@
+id: 01-jeecgboot
+status: draft
+format: portrait
+series: Radar GitHub · 2026-12-19
+link: 01-jeecgboot
+slides:
+- layout: cover
+  emoji: 🧩
+  eyebrow: Radar GitHub · Giải pháp
+  title: JeecgBoot - Nền tảng AI Low-Code nguồn mở
+  subtitle: Một nền tảng AI low-code miễn phí và mã nguồn mở với khả năng quản lý quyền, đa thuê dụng,
+    AI knowledge base và sinh mã nguồn tự động.
+- layout: stat
+  eyebrow: Số liệu theo ngày quét
+  value: '48.832'
+  label: sao trên GitHub
+  caption: Apache-2.0 · Java
+- layout: quote
+  text: Phát triển các hệ thống kinh doanh doanh nghiệp từ đầu thường tốn nhiều thời gian cho các tính
+    năng lặp đi lặp lại như quản lý phân quyền, đa thuê dụng và quy trình làm việc.
+  author: Vấn đề nó giải quyết
+- layout: flow
+  variant: after
+  title: Nó chạy thế nào
+  steps:
+  - text: 'AI Skills và Low-Code: Sử dụng ngôn ngữ tự nhiên để AI tự động tạo bảng, mã CRUD và phân quyền.'
+  - text: 'Cơ sở hạ tầng doanh nghiệp: Cung cấp sẵn các module phân quyền RBAC, đa thuê dụng, workflow
+      và báo cáo.'
+  - text: 'Nền tảng AI tích hợp: Hỗ trợ RAG, trợ lý chat AI, quản lý mô hình và kiến trúc luồng công việc.'
+- layout: features
+  title: Các mảnh ghép
+  items:
+  - emoji: 🧩
+    title: AI Application Platform
+    text: Nền tảng ứng dụng AI, quản lý mô hình và chatbot
+  - emoji: ⚙️
+    title: Code Generator
+    text: Trình sinh mã nguồn tự động cho frontend và backend
+  - emoji: 🔌
+    title: Online Development
+    text: Phát triển low-code trực tuyến với Online Form và Report
+  - emoji: 📦
+    title: System Management
+    text: Quản lý hệ thống, phân quyền, người dùng và đa thuê dụng
+- layout: checklist
+  title: Học được gì
+  tone: ok
+  items:
+  - Cách kết hợp AI với các nền tảng low-code doanh nghiệp
+  - Kiến trúc phân tách frontend và backend với Spring Boot và Vue3
+  - Xây dựng hệ thống với các module doanh nghiệp sẵn có
+- layout: pains
+  title: Lưu ý
+  tone: accent
+  items:
+  - emoji: ⚠️
+    text: Yêu cầu cấu hình Docker và các công cụ đi kèm
+  - emoji: ⚠️
+    text: Cần hiểu biết về Java và hệ sinh thái Spring Boot để mở rộng sâu
+- layout: cta
+  emoji: 📌
+  title: Lưu lại để học dần
+  text: Mỗi tuần hai lần có một repo mới.
+  show_link: false
+platforms:
+  facebook:
+    caption: 'Xây dựng hệ thống doanh nghiệp bằng AI và Low-Code với JeecgBoot!
+
+
+      Nội dung do AI tóm tắt từ README và cấu trúc repo; hãy đọc repo gốc trước khi dùng.'
+    first_comment: 'Repo gốc: {link}'
+    hashtags:
+    - JeecgBoot
+    - LowCode
+    - AI
+    - Java
+    - OpenSource

@@ -1,0 +1,78 @@
+id: 01-jeecgboot
+status: draft
+format: portrait
+series: Radar GitHub · 2026-12-23
+link: 01-jeecgboot
+slides:
+- layout: cover
+  emoji: 🧩
+  eyebrow: Radar GitHub · Giải pháp
+  title: Xây dựng hệ thống doanh nghiệp với JeecgBoot
+  subtitle: JeecgBoot là nền tảng AI low-code mã nguồn mở, tích hợp sẵn phân quyền, đa tenant, workflow,
+    báo cáo và AI knowledge base.
+- layout: stat
+  eyebrow: Số liệu theo ngày quét
+  value: '48.857'
+  label: sao trên GitHub
+  caption: Apache-2.0 · Java
+- layout: quote
+  text: Viết code quản trị lặp đi lặp lại tốn nhiều thời gian và dễ thiếu sót các tính năng cốt lõi như
+    phân quyền hay bảo mật. Đội ngũ phát triển thường mất hàng tuần chỉ để dựng khung dự án thay vì tập
+    trung vào nghiệp vụ chính.
+  author: Vấn đề nó giải quyết
+- layout: flow
+  variant: after
+  title: Nó chạy thế nào
+  steps:
+  - text: 'AI Sinh mã: AI tạo cấu trúc bảng, mã nguồn frontend và backend dựa trên yêu cầu tự nhiên.'
+  - text: 'Cấu hình Low-Code: Quản lý form, quy trình và báo cáo trực tuyến trên giao diện mà không cần
+      viết lại từ đầu.'
+  - text: 'Nền tảng AI & RAG: Tích hợp sẵn LLM, trợ lý chat, quy trình AI và cơ sở tri thức doanh nghiệp.'
+- layout: features
+  title: Các mảnh ghép
+  items:
+  - emoji: 🧩
+    title: Spring Boot
+    text: Backend framework cốt lõi xử lý logic nghiệp vụ và API
+  - emoji: ⚙️
+    title: Vue3 Frontend
+    text: Giao diện người dùng dựa trên Vue3, Vite và Ant Design Vue
+  - emoji: 🔌
+    title: AI Application Platform
+    text: Nền tảng tích hợp LLM, chatbot và RAG knowledge base
+  - emoji: 📦
+    title: Online Low-Code
+    text: Công cụ cấu hình form, sinh mã và quản lý biểu mẫu
+- layout: checklist
+  title: Học được gì
+  tone: ok
+  items:
+  - Tách biệt rõ ràng giữa phần nền tảng dùng chung và phần nghiệp vụ tùy chỉnh
+  - Tận dụng AI để tự động hóa các tác vụ lặp đi lặp lại như tạo CRUD và SQL
+  - Kết hợp kiến trúc low-code với khả năng mở rộng bằng mã nguồn Java
+- layout: pains
+  title: Lưu ý
+  tone: accent
+  items:
+  - emoji: ⚠️
+    text: Yêu cầu đội ngũ quen thuộc với hệ sinh thái Java và Spring Boot
+  - emoji: ⚠️
+    text: Cần cấu hình tài nguyên phần cứng đủ lớn khi chạy kèm các mô hình AI hoặc nhiều container Docker
+- layout: cta
+  emoji: 📌
+  title: Lưu lại để học dần
+  text: Mỗi tuần hai lần có một repo mới.
+  show_link: false
+platforms:
+  facebook:
+    caption: 'Xây dựng hệ thống doanh nghiệp cực nhanh với JeecgBoot - AI low-code platform miễn phí!
+
+
+      Nội dung do AI tóm tắt từ README và cấu trúc repo; hãy đọc repo gốc trước khi dùng.'
+    first_comment: 'Repo gốc: {link}'
+    hashtags:
+    - JeecgBoot
+    - LowCode
+    - AI
+    - Java
+    - Vue3

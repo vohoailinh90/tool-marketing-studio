@@ -1,0 +1,77 @@
+id: 02-ollama
+status: draft
+format: portrait
+series: Radar GitHub · 2026-12-26
+link: 02-ollama
+slides:
+- layout: cover
+  emoji: 🤖
+  eyebrow: Radar GitHub · AI
+  title: Chạy mô hình ngôn ngữ lớn cục bộ với Ollama
+  subtitle: Công cụ giúp bạn cài đặt, chạy và quản lý các mô hình ngôn ngữ lớn như Gemma, Llama ngay trên
+    máy tính cục bộ một cách bảo mật.
+- layout: stat
+  eyebrow: Số liệu theo ngày quét
+  value: '191.405'
+  label: sao trên GitHub
+  caption: MIT · Go
+- layout: quote
+  text: Nhiều nhân viên văn phòng và lập trình viên muốn sử dụng AI nhưng ngại việc dữ liệu cá nhân bị
+    gửi lên máy chủ bên ngoài. Họ cần một giải pháp chạy mô hình AI ngay trên thiết bị của mình mà không
+    mất chi phí hay lộ thông tin.
+  author: Vấn đề nó giải quyết
+- layout: flow
+  variant: after
+  title: Nó chạy thế nào
+  steps:
+  - text: 'Quản lý mô hình: Ollama cho phép tải xuống và lưu trữ các mô hình ngôn ngữ lớn trực tiếp trên
+      thiết bị cục bộ.'
+  - text: 'Giao diện dòng lệnh: Cung cấp câu lệnh đơn giản để khởi chạy, tương tác và tích hợp mô hình
+      vào các ứng dụng khác.'
+  - text: 'Hỗ trợ API: Mở REST API tại cổng cục bộ để các ứng dụng bên ngoài có thể gửi yêu cầu trò chuyện
+      dễ dàng.'
+- layout: features
+  title: Các mảnh ghép
+  items:
+  - emoji: 🧩
+    title: CLI
+    text: Giao diện dòng lệnh để quản lý và chạy mô hình
+  - emoji: ⚙️
+    title: REST API
+    text: Giao diện lập trình ứng dụng để kết nối với mã nguồn
+  - emoji: 🔌
+    title: Backend llama.cpp
+    text: Công cụ cốt lõi chạy suy luận mô hình AI
+- layout: checklist
+  title: Học được gì
+  tone: ok
+  items:
+  - Cách cài đặt và vận hành một mô hình AI cục bộ trên thiết bị của bạn
+  - Cách tải xuống các mô hình ngôn ngữ lớn yêu cầu kết nối internet
+  - Cách gọi API giao tiếp với mô hình AI từ ứng dụng Python hoặc JavaScript
+  - Cách tích hợp Ollama vào các trợ lý dòng lệnh và ứng dụng
+- layout: pains
+  title: Lưu ý
+  tone: accent
+  items:
+  - emoji: ⚠️
+    text: Yêu cầu máy tính có cấu hình phần cứng (RAM/GPU) đủ mạnh để chạy các mô hình lớn.
+  - emoji: ⚠️
+    text: Cần có kết nối internet để tải xuống các mô hình ngôn ngữ lần đầu tiên.
+- layout: cta
+  emoji: 📌
+  title: Lưu lại để học dần
+  text: Mỗi tuần hai lần có một repo mới.
+  show_link: false
+platforms:
+  facebook:
+    caption: 'Chạy AI ngay trên máy tính của bạn với Ollama một cách riêng tư và bảo mật!
+
+
+      Nội dung do AI tóm tắt từ README và cấu trúc repo; hãy đọc repo gốc trước khi dùng.'
+    first_comment: 'Repo gốc: {link}'
+    hashtags:
+    - ollama
+    - ai
+    - localai
+    - developer

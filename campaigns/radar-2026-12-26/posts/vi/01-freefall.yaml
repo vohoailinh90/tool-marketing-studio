@@ -1,0 +1,96 @@
+id: 01-freefall
+status: draft
+format: portrait
+series: Radar GitHub · 2026-12-26
+link: 01-freefall
+slides:
+- layout: cover
+  emoji: 🤖
+  eyebrow: Radar GitHub · AI
+  title: Điều khiển máy tính bằng giọng nói với Freefall
+  subtitle: Freefall là agent điều khiển màn hình và nhận lệnh giọng nói trên máy tính, tương thích với
+    OpenAI, Anthropic, Google Gemini, OpenRouter hoặc mô hình chạy cục…
+- layout: stat
+  eyebrow: Số liệu theo ngày quét
+  value: '43.650'
+  label: sao trên GitHub
+  caption: MIT · Python
+- layout: quote
+  text: Người dùng thường mất nhiều thời gian thực hiện các tác vụ lặp đi lặp lại trên máy tính bằng chuột
+    và phím. Các trợ lý AI thông thường chỉ tạo văn bản trò chuyện chứ không trực tiếp nhìn màn hình và
+    bấm chuột thao tác thay bạn.
+  author: Vấn đề nó giải quyết
+- layout: flow
+  variant: after
+  title: Nó chạy thế nào
+  steps:
+  - text: 'Truyền trực tiếp hình ảnh và âm thanh: Freefall truyền phát luồng màn hình và giọng nói của
+      người dùng theo thời gian thực ngay khi bạn bắt đầu nói.'
+  - text: 'Tách lớp quyết định nhanh: Hệ thống chuyển các phán đoán tức thì cho một mô hình phản xạ nhanh,
+      giúp giảm tải công việc cho mô hình lớn.'
+  - text: 'Lập kế hoạch hành động: Mô hình ngôn ngữ lớn tiếp nhận dữ liệu ngữ cảnh để phân tích giao diện
+      và lên kế hoạch các thao tác cần thực hiện.'
+  - text: 'Thực thi và cơ chế an toàn: Tự động kích hoạt sự kiện chuột/phím theo kế hoạch; chạm chuột
+      hoặc nhấn phím Esc hai lần sẽ lập tức dừng lại.'
+- layout: features
+  title: Các mảnh ghép
+  items:
+  - emoji: 🧩
+    title: Ứng dụng Desktop
+    text: Giao diện desktop trên macOS, quản lý cấp quyền hệ thống và lắng nghe phím tắt điều khiển.
+  - emoji: ⚙️
+    title: Brain Service
+    text: Dịch vụ nền xử lý logic AI, quản lý kết nối và điều phối giữa mô hình quyết định và mô hình
+      lập kế hoạch.
+  - emoji: 🔌
+    title: Decision Model
+    text: Mô hình xử lý phán đoán nhanh để đưa ra các phản xạ thao tác tức thì.
+  - emoji: 📦
+    title: Planner Model
+    text: Mô hình ngôn ngữ lớn (OpenAI, Claude, Gemini hoặc Ollama) chịu trách nhiệm lập kế hoạch các
+      bước hành động.
+- layout: checklist
+  title: Học được gì
+  tone: ok
+  items:
+  - 'Mô hình kiến trúc kết hợp: dùng mô hình phản xạ nhanh đi kèm mô hình lớn lập kế hoạch để tối ưu độ
+    trễ.'
+  - Quy trình chạy thử an toàn (dry run) nhằm hiển thị các bước dự định trước khi cho AI thao tác thật.
+  - Cách quản lý và chẩn đoán quyền ứng dụng desktop trên hệ điều hành macOS qua tệp JSON readiness.
+- layout: pains
+  title: Lưu ý
+  tone: accent
+  items:
+  - emoji: ⚠️
+    text: Chỉ hỗ trợ hệ điều hành macOS 14 trở lên trên máy Mac dùng chip Apple silicon; chip Intel không
+      được hỗ trợ.
+  - emoji: ⚠️
+    text: Phiên bản dành cho Windows và Linux hiện mới chỉ ở giai đoạn thử nghiệm (preview).
+  - emoji: ⚠️
+    text: Bản cài đặt Mac chưa được ký số Apple Developer ID chính thức (ad-hoc signed).
+- layout: cta
+  emoji: 📌
+  title: Lưu lại để học dần
+  text: Mỗi tuần hai lần có một repo mới.
+  show_link: false
+platforms:
+  facebook:
+    caption: 'Điều khiển máy tính bằng giọng nói với trợ lý AI mã nguồn mở Freefall!
+
+      Chỉ cần nói, AI sẽ nhìn màn hình và bấm chuột thay bạn.
+
+      Tương thích với OpenAI, Claude, Gemini hoặc chạy local qua Ollama.
+
+      Có chế độ dry run an toàn trước khi thao tác thật.
+
+      Hỗ trợ macOS Apple silicon từ macOS 14 trở lên.
+
+
+      Nội dung do AI tóm tắt từ README và cấu trúc repo; hãy đọc repo gốc trước khi dùng.'
+    first_comment: 'Repo gốc: {link}'
+    hashtags:
+    - Freefall
+    - AIAgent
+    - OpenSource
+    - ComputerUse
+    - MacOS

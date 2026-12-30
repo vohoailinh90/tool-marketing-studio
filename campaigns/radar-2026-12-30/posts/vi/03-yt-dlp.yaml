@@ -1,0 +1,86 @@
+id: 03-yt-dlp
+status: draft
+format: portrait
+series: Radar GitHub · 2026-12-30
+link: 03-yt-dlp
+slides:
+- layout: cover
+  emoji: 🧰
+  eyebrow: Radar GitHub · Phần mềm
+  title: Tải và cập nhật yt-dlp qua dòng lệnh
+  subtitle: yt-dlp là công cụ dòng lệnh bằng Python hỗ trợ tải âm thanh và video từ hàng ngàn trang web
+    khác nhau.
+- layout: stat
+  eyebrow: Số liệu theo ngày quét
+  value: '219.423'
+  label: sao trên GitHub
+  caption: Unlicense · Python
+- layout: quote
+  text: Người dùng cần lưu trữ video hoặc âm thanh từ các trang web nhưng các trang thường xuyên thay
+    đổi cơ chế tải khiến công cụ cũ bị hỏng. Việc thiếu cập nhật liên tục làm gián đoạn việc tải nội dung.
+  author: Vấn đề nó giải quyết
+- layout: flow
+  variant: after
+  title: Nó chạy thế nào
+  steps:
+  - text: 'Phân chia kênh phát hành: Dự án duy trì ba kênh: stable (hàng tháng), nightly (mỗi đêm trước
+      0:00 UTC nếu có thay đổi) và master (sau mỗi push vào master).'
+  - text: 'Cơ chế tự kiểm tra cập nhật: Trình tự cập nhật gửi yêu cầu tới GitHub REST API để kiểm tra
+      release tag mới trên kho lưu trữ tương ứng.'
+  - text: 'Chuyển đổi phiên bản linh hoạt: Người dùng có thể nâng cấp, hạ cấp hoặc chuyển kênh bản dựng
+      bằng cú pháp chỉ định kênh và mã phiên bản.'
+- layout: features
+  title: Các mảnh ghép
+  items:
+  - emoji: 🧩
+    title: CLI Executable
+    text: Tệp thực thi dòng lệnh đóng gói sẵn hoặc script zipimport hỗ trợ đa nền tảng
+  - emoji: ⚙️
+    title: Self-updater Engine
+    text: Cơ chế kiểm tra, tải và ghi đè phiên bản mới dựa trên kênh đã chọn
+  - emoji: 🔌
+    title: GitHub REST API
+    text: Dịch vụ cung cấp thông tin phiên bản phát hành mới nhất cho trình cập nhật
+- layout: checklist
+  title: Học được gì
+  tone: ok
+  items:
+  - Cách quản lý đa kênh phát hành (stable, nightly, canary/master)
+  - Giải pháp tự cập nhật nhị phân thông qua REST API của GitHub
+  - Cách xử lý giới hạn tốc độ (rate limit) khi cập nhật công cụ nguồn mở
+- layout: pains
+  title: Lưu ý
+  tone: accent
+  items:
+  - emoji: ⚠️
+    text: Bản stable có thể bị lỗi khi các trang web nguồn thay đổi cơ chế tải
+  - emoji: ⚠️
+    text: Bộ tự cập nhật bị giới hạn rate limit của GitHub REST API nếu dùng chung IP
+  - emoji: ⚠️
+    text: Các bản dựng nhị phân đóng gói PyInstaller chịu ràng buộc giấy phép GPLv3+
+- layout: cta
+  emoji: 📌
+  title: Lưu lại để học dần
+  text: Mỗi tuần hai lần có một repo mới.
+  show_link: false
+platforms:
+  facebook:
+    caption: 'yt-dlp: Công cụ dòng lệnh tải audio và video đa năng
+
+
+      - Hỗ trợ hàng ngàn trang web khác nhau
+
+      - Đa dạng kênh phát hành: stable, nightly, master
+
+      - Tự cập nhật linh hoạt qua lệnh CLI
+
+      - Chạy trên Windows, MacOS và Linux
+
+
+      Nội dung do AI tóm tắt từ README và cấu trúc repo; hãy đọc repo gốc trước khi dùng.'
+    first_comment: 'Repo gốc: {link}'
+    hashtags:
+    - ytdlp
+    - cli
+    - python
+    - opensource

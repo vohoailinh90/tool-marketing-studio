@@ -1,0 +1,82 @@
+id: 02-ollama
+status: draft
+format: portrait
+series: Radar GitHub · 2026-12-30
+link: 02-ollama
+slides:
+- layout: cover
+  emoji: 🤖
+  eyebrow: Radar GitHub · AI
+  title: Chạy mô hình ngôn ngữ lớn trên máy cá nhân với Ollama
+  subtitle: Công cụ mã nguồn mở giúp cài đặt, khởi chạy và quản lý các mô hình AI mã nguồn mở ngay trên
+    máy tính hoặc cloud.
+- layout: stat
+  eyebrow: Số liệu theo ngày quét
+  value: '191.873'
+  label: sao trên GitHub
+  caption: MIT · Go
+- layout: quote
+  text: Người dùng và lập trình viên muốn thử nghiệm AI cục bộ thường gặp khó khăn khi cài đặt thư viện
+    phụ thuộc và cấu hình phần cứng phức tạp.
+  author: Vấn đề nó giải quyết
+- layout: flow
+  variant: after
+  title: Nó chạy thế nào
+  steps:
+  - text: 'Nhận lệnh và quản lý mô hình: CLI nhận yêu cầu từ người dùng, quản lý việc tải mô hình và cấu
+      hình tài nguyên.'
+  - text: 'Cung cấp REST API server: Ollama chạy một máy chủ REST nội bộ để nhận các truy vấn chat và
+      xử lý yêu cầu suy luận.'
+  - text: 'Tính toán và suy luận: Backend sử dụng llama.cpp để nạp trọng số mô hình và thực thi suy luận
+      trên phần cứng.'
+- layout: features
+  title: Các mảnh ghép
+  items:
+  - emoji: 🧩
+    title: Ollama CLI
+    text: Giao diện dòng lệnh giúp người dùng tương tác, tải và chạy mô hình.
+  - emoji: ⚙️
+    title: API Server
+    text: Máy chủ REST nội bộ xử lý các endpoint trò chuyện và tích hợp ứng dụng bên ngoài.
+  - emoji: 🔌
+    title: llama.cpp backend
+    text: Engine tính toán nền tảng đảm nhận việc thực thi mô hình LLM.
+- layout: checklist
+  title: Học được gì
+  tone: ok
+  items:
+  - Mô hình ngôn ngữ có thể được đóng gói và phục vụ dễ dàng qua API chuẩn REST
+  - Đơn giản hóa trải nghiệm người dùng giúp tiếp cận công nghệ AI phức tạp chỉ bằng một dòng lệnh CLI
+  - Tách biệt giữa giao diện điều khiển (Go) và engine suy luận tối ưu phần cứng (llama.cpp)
+- layout: pains
+  title: Lưu ý
+  tone: accent
+  items:
+  - emoji: ⚠️
+    text: Cần đủ dung lượng ổ đĩa và RAM/GPU phù hợp với kích thước mô hình cần tải
+  - emoji: ⚠️
+    text: Tốc độ phản hồi phụ thuộc hoàn toàn vào cấu hình phần cứng của máy tính cá nhân
+- layout: cta
+  emoji: 📌
+  title: Lưu lại để học dần
+  text: Mỗi tuần hai lần có một repo mới.
+  show_link: false
+platforms:
+  facebook:
+    caption: 'Tự chạy mô hình AI trực tiếp trên máy tính cá nhân cực dễ với Ollama!
+
+      - Cài đặt nhanh qua 1 lệnh
+
+      - Hỗ trợ nhiều mô hình mở như Gemma, Qwen, DeepSeek
+
+      - Cung cấp sẵn REST API cho dự án của bạn
+
+
+      Nội dung do AI tóm tắt từ README và cấu trúc repo; hãy đọc repo gốc trước khi dùng.'
+    first_comment: 'Repo gốc: {link}'
+    hashtags:
+    - ollama
+    - ai
+    - opensource
+    - llm
+    - tech

@@ -1,0 +1,15 @@
+tool: github-radar
+langs:
+- vi
+platforms:
+- facebook
+goal: 'Share what 3 popular free GitHub projects teach, scanned on 2026-12-30: one clear explanation per
+  project, so readers learn the idea and save the post.'
+links:
+  01-artex: https://github.com/BaaRai/ARTEX
+  02-ollama: https://github.com/ollama/ollama
+  03-yt-dlp: https://github.com/yt-dlp/yt-dlp
+utm:
+  medium: social
+  campaign: radar-2026-12-30
+schedule: []

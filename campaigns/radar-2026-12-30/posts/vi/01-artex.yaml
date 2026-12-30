@@ -1,0 +1,97 @@
+id: 01-artex
+status: draft
+format: portrait
+series: Radar GitHub · 2026-12-30
+link: 01-artex
+slides:
+- layout: cover
+  emoji: 🤖
+  eyebrow: Radar GitHub · AI
+  title: 'ARTEX: Hệ thống kiểm thử bảo mật tự động bằng AI'
+  subtitle: ARTEX là hệ thống pentest tự động mã nguồn mở dùng AI, self-hosted, hỗ trợ nhiều model LLM
+    và cung cấp bằng chứng cho từng lỗ hổng tìm thấy.
+- layout: stat
+  eyebrow: Số liệu theo ngày quét
+  value: '58.264'
+  label: sao trên GitHub
+  caption: AGPL-3.0 · Go
+- layout: quote
+  text: Các chuyên gia bảo mật và quản trị viên hệ thống thường tốn nhiều giờ rà soát lỗ hổng thủ công
+    lặp đi lặp lại. Việc chạy công cụ pentest tự do tiềm ẩn nguy cơ mất an toàn dữ liệu và thiếu kiểm
+    soát phạm vi tấn công.
+  author: Vấn đề nó giải quyết
+- layout: flow
+  variant: after
+  title: Nó chạy thế nào
+  steps:
+  - text: 'Điều phối trung tâm: Bảng điều khiển ARTEX tiếp nhận yêu cầu từ người dùng, quản lý cấu hình
+      và phân tích dữ liệu qua cơ sở dữ liệu PostgreSQL.'
+  - text: 'Thực thi tác vụ cách ly: Mô-đun artex-runner nhận lệnh từ bảng điều khiển và trực tiếp sinh
+      ra các worker sandbox thông qua Docker socket cho mỗi nhiệm vụ pentest.'
+  - text: 'Kiểm soát lưu lượng mạng: Dịch vụ artex-egress-proxy giám sát và lọc lưu lượng mạng đi ra của
+      các worker nhằm đảm bảo tác vụ không vượt phạm vi an toàn.'
+  - text: 'Trích xuất bằng chứng: Các công cụ tích hợp sẵn (nmap, nuclei, ffuf, sqlmap) quét hệ thống
+      mục tiêu và trả về kết quả có bằng chứng thực tế cho người dùng.'
+- layout: features
+  title: Các mảnh ghép
+  items:
+  - emoji: 🧩
+    title: Bảng điều khiển (artex)
+    text: Máy chủ web giao diện quản lý, xử lý xác thực và phân tích bảo mật
+  - emoji: ⚙️
+    title: Cơ sở dữ liệu (PostgreSQL)
+    text: Lưu trữ dữ liệu quét, cấu hình người dùng và các khóa mật mã
+  - emoji: 🔌
+    title: Trình điều phối (artex-runner)
+    text: Tiếp nhận lệnh từ panel và gọi Docker socket để dựng worker chạy lệnh
+  - emoji: 📦
+    title: Môi trường thử nghiệm (artex-worker)
+    text: Sandbox chứa bộ công cụ quét thực tế như nmap, nuclei, sqlmap
+  - emoji: 🧠
+    title: Kiểm soát kết nối (artex-egress-proxy)
+    text: Lọc và định tuyến lưu lượng kết nối ra ngoài từ các worker sandbox
+- layout: checklist
+  title: Học được gì
+  tone: ok
+  items:
+  - Cách quản lý vòng đời container sandbox độc lập theo từng tác vụ qua Docker socket
+  - Kỹ thuật kiểm soát quyền thực thi ngặt nghèo (privilege drop) để cô lập agent AI an toàn
+  - Thiết kế kiến trúc proxy egress nhằm hạn chế rò rỉ hoặc quét ngoài phạm vi cho phép
+- layout: pains
+  title: Lưu ý
+  tone: accent
+  items:
+  - emoji: ⚠️
+    text: Yêu cầu có sẵn API key từ dịch vụ LLM bên ngoài (Anthropic hoặc OpenAI) để vận hành tính năng
+      AI
+  - emoji: ⚠️
+    text: Bắt buộc dùng overlay compose riêng trên Docker Desktop để tránh lỗi phân quyền thư mục
+  - emoji: ⚠️
+    text: Cần cài đặt PostgreSQL và plugin docker-buildx trước khi triển khai
+- layout: cta
+  emoji: 📌
+  title: Lưu lại để học dần
+  text: Mỗi tuần hai lần có một repo mới.
+  show_link: false
+platforms:
+  facebook:
+    caption: 'Khám phá ARTEX: Nền tảng pentest tự động mã nguồn mở bằng AI.
+
+
+      - Tự host hoàn toàn trên hạ tầng Docker nội bộ
+
+      - Tích hợp sẵn bộ công cụ nmap, nuclei, sqlmap
+
+      - Kiểm soát an toàn qua sandbox và proxy egress
+
+      - Cung cấp bằng chứng thực tế cho từng phát hiện
+
+
+      Nội dung do AI tóm tắt từ README và cấu trúc repo; hãy đọc repo gốc trước khi dùng.'
+    first_comment: 'Repo gốc: {link}'
+    hashtags:
+    - ARTEX
+    - Pentest
+    - CyberSecurity
+    - Docker
+    - AI

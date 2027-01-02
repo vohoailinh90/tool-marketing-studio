@@ -1,0 +1,78 @@
+id: 01-reelcue
+status: draft
+format: portrait
+series: Radar GitHub · 2027-01-02
+link: 01-reelcue
+slides:
+- layout: cover
+  emoji: 🚀
+  eyebrow: Radar GitHub · Khởi nghiệp
+  title: 'ReelCue: Chấm điểm và lồng nhạc cho video bằng AI'
+  subtitle: Skill chấm điểm video miễn phí cho AI agent giúp lập kế hoạch theo hội thoại, đồng bộ hiệu
+    ứng âm thanh và xuất ra Remotion.
+- layout: stat
+  eyebrow: Số liệu theo ngày quét
+  value: '321'
+  label: sao trên GitHub
+  caption: MIT · Python
+- layout: quote
+  text: Các trình tạo nhạc AI thông thường chỉ xuất ra một đoạn âm thanh stereo duy nhất mà không quan
+    tâm đến nhịp cắt hình hay giọng nói trong video.
+  author: Vấn đề nó giải quyết
+- layout: flow
+  variant: after
+  title: Nó chạy thế nào
+  steps:
+  - text: 'Phân tích video: AI agent quan sát các nhịp cắt, cảnh quay và bảo vệ phần hội thoại gốc trước
+      khi tạo nhạc.'
+  - text: 'So sánh và chọn lựa: Đề xuất các hướng âm nhạc phù hợp dựa trên các mẫu có sẵn hoặc tổng hợp
+      mã nguồn.'
+  - text: 'Xuất và đồng bộ: Đồng bộ hiệu ứng âm thanh chính xác theo khung hình và hỗ trợ xuất file cho
+      Remotion.'
+- layout: features
+  title: Các mảnh ghép
+  items:
+  - emoji: 🧩
+    title: ReelCue Skill
+    text: Skill cốt lõi cho AI agent lên kịch bản âm thanh và gọi công cụ xử lý.
+  - emoji: ⚙️
+    title: Local Bridge
+    text: Cầu nối cục bộ cho các công cụ agent và FFmpeg.
+  - emoji: 🔌
+    title: FFmpeg
+    text: Công cụ xử lý tệp đa phương tiện phía sau.
+- layout: checklist
+  title: Học được gì
+  tone: ok
+  items:
+  - Cách kết hợp AI agent với công cụ xử lý đa phương tiện cục bộ
+  - Tầm quan trọng của việc bảo vệ âm thanh hội thoại gốc trong chỉnh sửa video
+  - Quy trình làm nhạc nền không phụ thuộc vào một lần tạo duy nhất trên mây
+- layout: pains
+  title: Lưu ý
+  tone: accent
+  items:
+  - emoji: ⚠️
+    text: Yêu cầu biết sử dụng dòng lệnh terminal cơ bản
+  - emoji: ⚠️
+    text: Cần cài đặt sẵn FFmpeg trên hệ thống
+  - emoji: ⚠️
+    text: Hiệu năng phụ thuộc vào cấu hình máy cục bộ khi chạy tách giọng nói hoặc xử lý video
+- layout: cta
+  emoji: 📌
+  title: Lưu lại để học dần
+  text: Mỗi tuần hai lần có một repo mới.
+  show_link: false
+platforms:
+  facebook:
+    caption: 'Tạo nhạc nền khớp từng khung hình video với ReelCue và AI agent!
+
+
+      Nội dung do AI tóm tắt từ README và cấu trúc repo; hãy đọc repo gốc trước khi dùng.'
+    first_comment: 'Repo gốc: {link}'
+    hashtags:
+    - ReelCue
+    - AI
+    - VideoScoring
+    - Python
+    - Remotion
